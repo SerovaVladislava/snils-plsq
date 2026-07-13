@@ -1,0 +1,11 @@
+# Локальные настройки Claude Code
+.claude/
+
+# ОС / редакторы
+Thumbs.db
+.DS_Store
+.vscode/
+
+# Логи SQL*Plus / SQLcl
+*.lst
+*.log
