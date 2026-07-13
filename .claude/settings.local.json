@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -)",
+      "Bash(awk 'BEGIN{d=\"112233445\"; s=0; for\\(i=1;i<=9;i++\\){s+=substr\\(d,i,1\\)*\\(10-i\\)} ctrl=s%101; if\\(ctrl==100\\)ctrl=0; printf \"sum=%d control=%02d \\(expected 95\\)\\\\n\", s, ctrl}')",
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(gh auth *)",
+      "Bash(git config *)",
+      "Bash(echo \"user.name : $\\(git config --global user.name\\)\")",
+      "Bash(echo \"user.email: $\\(git config --global user.email\\)\")"
+    ]
+  }
+}
